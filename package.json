@@ -1,0 +1,30 @@
+{
+  "name": "github-stats",
+  "version": "1.0.0",
+  "description": "Generate beautiful GitHub statistics for your repositories - analyze commits locally or via GitHub API",
+  "main": "index.js",
+  "bin": {
+    "github-stats": "./bin/github-stats.js"
+  },
+  "scripts": {
+    "start": "node bin/github-stats.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github",
+    "stats",
+    "statistics",
+    "commits",
+    "yearly-review",
+    "git"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
